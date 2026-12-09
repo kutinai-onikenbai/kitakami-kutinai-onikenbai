@@ -1866,3 +1866,25 @@ html {
   transform: none;
   box-shadow: none;
 }
+/* 公演写真を中央に、切り取らずに表示 */
+.performance-photo-single {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 760px;
+  min-width: 0;
+  margin: 32px auto 0;
+}
+
+.performance-photo-single > img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
