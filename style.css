@@ -1888,3 +1888,21 @@ html {
   object-fit: contain;
   margin: 0 auto;
 }
+
+.newyear {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.newyear img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.newyear p {
+  line-height: 2;
+  margin-top: 20px;
+}
